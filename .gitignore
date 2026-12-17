@@ -1,0 +1,28 @@
+
+# Java build outputs
+target/
+build/
+out/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Audio and temporary files
+*.wav
+*.mp3
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+*.class

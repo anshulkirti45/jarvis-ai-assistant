@@ -1,0 +1,209 @@
+
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #070c15;
+}
+
+.main {
+    -fx-background-color: #070c15;
+}
+
+.header {
+    -fx-padding: 20 28 18 28;
+    -fx-background-color: #0b1320;
+    -fx-border-color: transparent transparent #1b3449 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.logo {
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #54ddff;
+    -fx-letter-spacing: 4px;
+}
+
+.subtitle {
+    -fx-font-size: 9px;
+    -fx-text-fill: #6e8da7;
+    -fx-letter-spacing: 2px;
+}
+
+.status {
+    -fx-font-size: 10px;
+    -fx-text-fill: #6ce6bd;
+    -fx-letter-spacing: 1px;
+}
+
+.status-dot {
+    -fx-text-fill: #6ce6bd;
+    -fx-font-size: 10px;
+}
+
+.hero {
+    -fx-background-color: linear-gradient(
+            to bottom,
+            #0b1422,
+            #080e19
+    );
+    -fx-border-color: transparent transparent #172b3e transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.visualizer-title {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #9cecff;
+    -fx-letter-spacing: 3px;
+}
+
+.state-text {
+    -fx-font-size: 9px;
+    -fx-text-fill: #648da5;
+    -fx-letter-spacing: 2px;
+}
+
+.section-title {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6d8da6;
+    -fx-letter-spacing: 2px;
+    -fx-padding: 6 0 4 2;
+}
+
+.messages {
+    -fx-background-color: transparent;
+}
+
+.chat-scroll {
+    -fx-background-color: transparent;
+    -fx-background: #070c15;
+    -fx-border-color: transparent;
+}
+
+.chat-scroll > .viewport {
+    -fx-background-color: #070c15;
+}
+
+.chat-scroll .scroll-bar:vertical {
+    -fx-background-color: transparent;
+    -fx-pref-width: 8px;
+}
+
+.chat-scroll .scroll-bar:vertical .thumb {
+    -fx-background-color: #24435b;
+    -fx-background-radius: 8px;
+}
+
+.chat-scroll .scroll-bar:vertical .track {
+    -fx-background-color: transparent;
+}
+
+.welcome-message {
+    -fx-background-color: #0d1927;
+    -fx-text-fill: #83a9c1;
+    -fx-font-size: 12px;
+    -fx-line-spacing: 6px;
+    -fx-padding: 14px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #1c3549;
+    -fx-border-radius: 10px;
+}
+
+.user-bubble {
+    -fx-background-color: #102a3d;
+    -fx-background-radius: 14 14 3 14;
+    -fx-padding: 13 16 13 16;
+    -fx-border-color: #20516b;
+    -fx-border-radius: 14 14 3 14;
+}
+
+.ai-bubble {
+    -fx-background-color: #0d1927;
+    -fx-background-radius: 14 14 14 3;
+    -fx-padding: 13 16 13 16;
+    -fx-border-color: #1b3d52;
+    -fx-border-radius: 14 14 14 3;
+}
+
+.user-name {
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #63dfff;
+    -fx-letter-spacing: 1px;
+}
+
+.ai-name {
+    -fx-font-size: 9px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6de6c2;
+    -fx-letter-spacing: 1px;
+}
+
+.message-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #dce9f4;
+    -fx-line-spacing: 4px;
+}
+
+.thinking {
+    -fx-font-size: 11px;
+    -fx-text-fill: #67ddff;
+    -fx-padding: 10px 12px;
+}
+
+.bottom {
+    -fx-padding: 16 24 14 24;
+    -fx-background-color: #0b1320;
+    -fx-border-color: #1a3449 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+.message-input {
+    -fx-background-color: #0d1b2a;
+    -fx-background-radius: 10px;
+    -fx-border-color: #24445b;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-text-fill: #e1f3ff;
+    -fx-prompt-text-fill: #60798e;
+    -fx-font-size: 13px;
+    -fx-padding: 14px;
+}
+
+.message-input:focused {
+    -fx-border-color: #40ccef;
+    -fx-effect: dropshadow(
+            gaussian,
+            rgba(44, 190, 240, 0.14),
+            10, 0.1, 0, 0
+    );
+}
+
+.send-button {
+    -fx-background-color: #36c6ed;
+    -fx-text-fill: #07121c;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-letter-spacing: 1px;
+    -fx-background-radius: 9px;
+    -fx-padding: 15 21 15 21;
+    -fx-cursor: hand;
+}
+
+.send-button:hover {
+    -fx-background-color: #83e7ff;
+}
+
+.send-button:pressed {
+    -fx-background-color: #21a6d0;
+}
+
+.send-button:disabled {
+    -fx-opacity: 0.5;
+}
+
+.footer {
+    -fx-font-size: 8px;
+    -fx-text-fill: #536d82;
+    -fx-letter-spacing: 1.5px;
+}
