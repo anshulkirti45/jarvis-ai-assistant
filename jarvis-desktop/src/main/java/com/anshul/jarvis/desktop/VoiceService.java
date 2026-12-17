@@ -27,10 +27,10 @@ public final class VoiceService implements AutoCloseable {
     private static final float SAMPLE_RATE = 16000.0f;
 
     private static final String STOP_PYTHON_PATH =
-            "D:\\Jarvis\\stop-test\\venv\\Scripts\\python.exe";
+            "python\\.venv\\Scripts\\python.exe";
 
     private static final String STOP_SCRIPT =
-            "D:\\Jarvis\\stop-test\\stop_detector.py";
+            "python\\stop_detector.py";
 
     private static final int SILENCE_LIMIT_MS = 1200;
     private static final int MAX_COMMAND_MS = 12000;

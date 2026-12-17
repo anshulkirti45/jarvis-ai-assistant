@@ -26,3 +26,5 @@ out/
 Thumbs.db
 
 *.class
+# JARVIS STOP detector models
+jarvis-desktop/python/models/
